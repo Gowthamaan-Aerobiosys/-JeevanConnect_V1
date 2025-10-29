@@ -1,0 +1,57 @@
+name: jeevanconnect
+description: "Jeevan Connect app  is a powerful tool that lets you manage ventilators easily  in one place  "
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.4 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  url_launcher: ^6.3.1
+  objectbox: ^4.0.3
+  http: ^1.2.2
+  path_provider: ^2.1.4
+  intl: ^0.18.1
+  async: ^2.11.0
+  flutter_form_bloc: ^0.31.0
+  connectivity_plus: 6.0.1
+  permission_handler: ^11.3.1
+  objectbox_flutter_libs: ^4.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.11
+  flutter_launcher_icons: ^0.14.1
+  objectbox_generator: ^4.0.3
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Teachers
+      fonts:
+        - asset: assets/fonts/Teachers-Regular.ttf
+          style: normal
+        - asset: assets/fonts/Teachers-Medium.ttf
+          weight: 500
+          style: normal
+        - asset: assets/fonts/Teachers-SemiBold.ttf
+          weight: 700
+          style: normal
+        - asset: assets/fonts/Teachers-Bold.ttf
+          weight: 800
+          style: normal
+        - asset: assets/fonts/Teachers-ExtraBold.ttf
+          weight: 900
+          style: normal
+
+  assets:
+    - assets/audio/
+    - assets/gif/
+    - assets/images/

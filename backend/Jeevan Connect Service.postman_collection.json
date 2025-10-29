@@ -1,0 +1,98 @@
+{
+	"info": {
+		"_postman_id": "a6af5c1a-98d5-4379-8854-54f77dcc7a2a",
+		"name": "Jeevan Connect Service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "39195881"
+	},
+	"item": [
+		{
+			"name": "api",
+			"item": [
+				{
+					"name": "Auth",
+					"item": [
+						{
+							"name": "signup",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "first_name",
+											"value": "Vikram",
+											"type": "text"
+										},
+										{
+											"key": "last_name",
+											"value": "Palani",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "vikranpalani@gmail.com",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "YourPassWordIStrong!",
+											"type": "text"
+										},
+										{
+											"key": "registration_number",
+											"value": "REG123",
+											"type": "text"
+										}
+									]
+								},
+								"url": "http://127.0.0.1:8000/api/signup/"
+							},
+							"response": []
+						},
+						{
+							"name": "signin",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "formdata",
+									"formdata": [
+										{
+											"key": "email",
+											"value": "vikranpalani@gmail.com",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "YourPassWordIStrong!",
+											"type": "text"
+										}
+									]
+								},
+								"url": "http://127.0.0.1:8000/api/signin/"
+							},
+							"response": []
+						},
+						{
+							"name": "me",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Authorization",
+										"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzI5NzA1MzA5LCJpYXQiOjE3Mjk2MTg5MDksImp0aSI6ImIyNDI2ZDU2YzA1MDRlM2VhZDkyYzU1OWFmYWUwOTIxIiwidXNlcl9pZCI6ImY1ZjAxMTZkLWQ4ZWQtNGNiZC1iODM2LTc5NGZmODYzNTAyYSJ9.sKOzka0wK4haZYrynHHRn4FPKy0SvBcoTrEU8OyRyUc",
+										"type": "text"
+									}
+								],
+								"url": "http://127.0.0.1:8000/api/me/"
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	]
+}
